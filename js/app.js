@@ -69,7 +69,7 @@ function renderSettings() {
                  value="${b.startDate}" required></label>
         <button class="btn lime">Save budget</button>
       </form>
-    </section>`
+    </section>`;
   document.getElementById('budgetForm').onsubmit = saveBudget;
 }
 
